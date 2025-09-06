@@ -228,6 +228,7 @@ namespace Demo
 
             #endregion
 
+
             #region Generation Operators - Deferred Execution
 
             // Generation operators are static methods in Enumerable.
